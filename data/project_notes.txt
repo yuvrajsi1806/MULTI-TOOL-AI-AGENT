@@ -1,0 +1,21 @@
+
+Project Name: AI Multi-Tool Agent
+
+Developer: Yuvraj Singh Rajpurohit
+
+Project Description:
+This project demonstrates an AI agent that can use multiple tools to perform tasks.
+
+Technologies:
+- Python
+- Google Gemini
+- DuckDuckGo Search
+- Python Calculator
+
+Main Features:
+1. Mathematical calculations.
+2. Internet searches.
+3. Reading local text files.
+
+Project Status:
+Development in progress.
